@@ -1,11 +1,11 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.9/Khabarnama-v1.0.9.apk",
-  "sha256": "a8d9747e17de136cb92e4828336d1ba774b9fb0fe62a2958690b259bd5c012e7",
-  "fileSizeBytes": 3657830,
-  "tagName": "v1.0.9",
-  "publishedAt": "2026-12-03T15:40:13Z",
-  "releaseNotes": "build: enable R8 minification and security hardening",
+  "versionCode": 11,
+  "versionName": "1.0.10",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.10/Khabarnama-v1.0.10.apk",
+  "sha256": "1135a427dba0025966a8c2b0a8e6e18faa36d00d2dc6bee0f80d9de05a4b7f27",
+  "fileSizeBytes": 3674214,
+  "tagName": "v1.0.10",
+  "publishedAt": "2026-12-03T16:24:09Z",
+  "releaseNotes": "refactor(network): improve URL handling and security",
   "forceUpdate": false
 }
