@@ -1,12 +1,12 @@
 {
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.17/Khabarnama-v1.0.17.apk",
-  "sha256": "7aac97f04b2c9490c8315efb08482e26c29aec8c3d3a769d80aa20db96884bb0",
-  "fileSizeBytes": 4322464,
-  "tagName": "v1.0.17",
-  "publishedAt": "2026-12-04T10:39:07Z",
-  "releaseNotes": "feat(news): add WebView-based content fetcher and improve extraction",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.18/Khabarnama-v1.0.18.apk",
+  "sha256": "963752b60a8075ee3b6d51127cdd9e7dda4d802fd05b329e6d7d990e1e5f23b3",
+  "fileSizeBytes": 4338848,
+  "tagName": "v1.0.18",
+  "publishedAt": "2026-12-04T11:37:55Z",
+  "releaseNotes": "feat: add deep link support and optimize performance",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
