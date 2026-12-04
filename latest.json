@@ -1,12 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.12/Khabarnama-v1.0.12.apk",
-  "sha256": "77ec7c729db06d97b464df90f410007c5d438db28270528c42a0ddc78fc07953",
-  "fileSizeBytes": 4273312,
-  "tagName": "v1.0.12",
-  "publishedAt": "2026-12-03T22:56:51Z",
-  "releaseNotes": "ci: improve signing secret validation in build workflow",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.13/Khabarnama-v1.0.13.apk",
+  "sha256": "331732db4918ca26cd0af88d5f5bf87162d68c17ceebcd6a589be74268856276",
+  "fileSizeBytes": 4289696,
+  "tagName": "v1.0.13",
+  "publishedAt": "2026-12-04T00:09:30Z",
+  "releaseNotes": "feat: improve article content extraction and media handling",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
