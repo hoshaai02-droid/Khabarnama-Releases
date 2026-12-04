@@ -104,5 +104,108 @@
     </footer>
 
   </main>
+<!-- KHABARNAMA-DEEPLINK-START -->
+<style>
+  .kn-shared { width: 100%; margin: 16px auto; max-width: 440px; padding: 16px; border-radius: 16px; background: rgba(255,255,255,0.06); border: 1px solid rgba(148,163,184,0.28); text-align: center; box-sizing: border-box; }
+  .kn-shared-label { font-size: 12px; opacity: 0.78; font-weight: 700; margin-bottom: 6px; }
+  .kn-shared-title { font-size: 16px; font-weight: 800; line-height: 1.8; margin-bottom: 4px; }
+  .kn-shared-source { font-size: 13px; opacity: 0.78; margin-bottom: 12px; }
+  .kn-open-btn { display: inline-flex; align-items: center; justify-content: center; width: 100%; padding: 14px 20px; border-radius: 14px; background: #2563eb; color: #fff; text-decoration: none; font-size: 16px; font-weight: 700; margin-bottom: 8px; box-sizing: border-box; }
+  .kn-open-btn.secondary { background: transparent; color: #60a5fa; border: 2px solid #3b82f6; }
+  .kn-hint { font-size: 12px; opacity: 0.78; line-height: 1.7; }
+</style>
+<script>
+(function () {
+  var APP_ID = "com.aistudio.khabarnama.qxmkpv";
+  var PAGE = location.origin + location.pathname;
+  var params = new URLSearchParams(location.search);
+  var hasArticle = !!(params.get("id") || params.get("u") || params.get("url"));
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  if (!hasArticle) return;
+
+  var card = document.createElement("div");
+  card.id = "shared";
+  card.className = "kn-shared";
+
+  var lbl = document.createElement("div");
+  lbl.className = "kn-shared-label";
+  lbl.textContent = "خبر اشتراک‌گذاشته‌شده";
+  card.appendChild(lbl);
+
+  var ttl = document.createElement("div");
+  ttl.id = "shared-title";
+  ttl.className = "kn-shared-title";
+  ttl.textContent = (params.get("t") || params.get("title") || "یک خبر برای شما ارسال شده است").slice(0, 200);
+  card.appendChild(ttl);
+
+  var src = document.createElement("div");
+  src.id = "shared-source";
+  src.className = "kn-shared-source";
+  src.textContent = (params.get("s") || params.get("source") || "").slice(0, 60);
+  card.appendChild(src);
+
+  var openBtn = document.createElement("a");
+  openBtn.id = "open-app";
+  openBtn.className = "kn-open-btn";
+  openBtn.textContent = "باز کردن خبر در خبرنما";
+  card.appendChild(openBtn);
+
+  var hint = document.createElement("p");
+  hint.id = "open-hint";
+  hint.className = "kn-hint";
+  hint.textContent = "اگر برنامه را دارید باز می‌شود؛ در غیر این صورت از دکمه‌ی دانلود پایین استفاده کنید.";
+  card.appendChild(hint);
+
+  var cta = document.querySelector("a.cta-btn, a[href*='releases'], a[href$='.apk'], a[download], .btn, button");
+  if (cta && cta.parentNode) {
+    cta.parentNode.insertBefore(card, cta);
+  } else {
+    (document.querySelector("main") || document.body).prepend(card);
+  }
+
+  if (!isAndroid) {
+    openBtn.hidden = true;
+    hint.textContent = "خبرنما یک اپلیکیشن اندروید است. برای خواندن این خبر آن را نصب کنید.";
+    return;
+  }
+
+  var appParams = new URLSearchParams(location.search);
+  appParams.delete("nointent");
+  var appQuery = appParams.toString();
+  var querySuffix = appQuery ? ("?" + appQuery) : "";
+
+  var fbParams = new URLSearchParams(appParams.toString());
+  fbParams.set("nointent", "1");
+  var fallback = PAGE + "?" + fbParams.toString();
+
+  var customUrl = "khabarnama://article" + querySuffix;
+  var intentUrl = "intent://article" + querySuffix +
+    "#Intent;scheme=khabarnama;package=" + APP_ID +
+    ";S.browser_fallback_url=" + encodeURIComponent(fallback) + ";end";
+
+  var isChromeIntent = /Chrome|Chromium|EdgA|SamsungBrowser|OPR/i.test(navigator.userAgent) &&
+    !/Firefox|;\s*wv\)/i.test(navigator.userAgent);
+  openBtn.setAttribute("href", isChromeIntent ? intentUrl : customUrl);
+  openBtn.addEventListener("click", function () {
+    if (!isChromeIntent) return;
+    setTimeout(function () {
+      if (document.visibilityState === "visible") location.href = customUrl;
+    }, 900);
+  });
+
+  if (!params.get("nointent")) {
+    location.href = isChromeIntent ? intentUrl : customUrl;
+    setTimeout(function () {
+      if (document.visibilityState === "visible") {
+        hint.textContent = "روی دکمه بالا بزنید تا خبر در برنامه باز شود؛ اگر نصب نیست از دکمه دانلود پایین استفاده کنید.";
+      }
+    }, 1200);
+  } else {
+    openBtn.classList.add("secondary");
+    hint.textContent = "برنامه روی این گوشی پیدا نشد. ابتدا آن را دانلود و نصب کنید، سپس دوباره روی لینک خبر بزنید.";
+  }
+})();
+</script>
+<!-- KHABARNAMA-DEEPLINK-END -->
 </body>
 </html>
