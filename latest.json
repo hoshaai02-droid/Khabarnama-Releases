@@ -1,12 +1,12 @@
 {
-  "versionCode": 22,
-  "versionName": "1.0.21",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.21/Khabarnama-v1.0.21.apk",
-  "sha256": "1cf58f82769cff82680162cc7f6263e1005fd66c7d0cd7f6dae675a20b0dad14",
+  "versionCode": 23,
+  "versionName": "1.0.22",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.22/Khabarnama-v1.0.22.apk",
+  "sha256": "72ae23c89970dbc40b53f6e06482640f88614a1496a2a92dce4c0e536206b4c3",
   "fileSizeBytes": 4355232,
-  "tagName": "v1.0.21",
-  "publishedAt": "2026-12-04T15:22:56Z",
-  "releaseNotes": "build: configure Robolectric for offline testing",
+  "tagName": "v1.0.22",
+  "publishedAt": "2026-12-04T17:13:42Z",
+  "releaseNotes": "feat: optimize feed parsing and data fetching",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
