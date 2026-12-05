@@ -1,12 +1,12 @@
 {
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.29/Khabarnama-v1.0.29.apk",
-  "sha256": "f9921d42994b9e167cb5e44f618fccc118f718b352579e4428fb2d482558daaa",
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.30/Khabarnama-v1.0.30.apk",
+  "sha256": "9f1015d28e65777813f13755baa51a8b07f7438365e17932e99d9c9d8b599c66",
   "fileSizeBytes": 4441248,
-  "tagName": "v1.0.29",
-  "publishedAt": "2026-12-05T23:01:07Z",
-  "releaseNotes": "feat(ads): implement session-based ad tracking",
+  "tagName": "v1.0.30",
+  "publishedAt": "2026-12-05T23:27:02Z",
+  "releaseNotes": "Delete ads.json",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
