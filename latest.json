@@ -1,12 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.23/Khabarnama-v1.0.23.apk",
-  "sha256": "6c2797c4b2a4f4deff186cdc959e0f38ff350981ff111b72c8b46c00f55558a5",
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.24/Khabarnama-v1.0.24.apk",
+  "sha256": "9c57d4d6ac430ad660d7e61b5358c8aa8a73f4f67651cc60feb4c51ab7fee69e",
   "fileSizeBytes": 4355232,
-  "tagName": "v1.0.23",
-  "publishedAt": "2026-12-04T22:34:52Z",
-  "releaseNotes": "refactor: improve code robustness and efficiency",
+  "tagName": "v1.0.24",
+  "publishedAt": "2026-12-05T07:29:27Z",
+  "releaseNotes": "refactor: optimize news feed loading and metrics flow",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
