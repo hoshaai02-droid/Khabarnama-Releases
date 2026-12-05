@@ -1,12 +1,12 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.26",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.26/Khabarnama-v1.0.26.apk",
-  "sha256": "a965924a6aab104729a72b45ee0dbded8c92fc49842d3167042dd46ea48c06b2",
-  "fileSizeBytes": 4388000,
-  "tagName": "v1.0.26",
-  "publishedAt": "2026-12-05T10:41:32Z",
-  "releaseNotes": "feat(news): add fallback image support for articles",
+  "versionCode": 28,
+  "versionName": "1.0.27",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.27/Khabarnama-v1.0.27.apk",
+  "sha256": "a41175cc13188671719bbce97cfe25a558eaaedef2f6e68590f129e47cbbacb5",
+  "fileSizeBytes": 4420768,
+  "tagName": "v1.0.27",
+  "publishedAt": "2026-12-05T16:02:27Z",
+  "releaseNotes": "feat: implement keyset pagination and next-page support",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
