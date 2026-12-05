@@ -2,11 +2,11 @@
   "versionCode": 31,
   "versionName": "1.0.30",
   "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.30/Khabarnama-v1.0.30.apk",
-  "sha256": "0bbef054cb86e33bf72ea04aa9a237bfca96fba09d3d44ba2a384c7ca8229e83",
+  "sha256": "6ac186276314c34a39cb03396cef7233f4d128a0b500d7f87573ef342b10dac7",
   "fileSizeBytes": 4441248,
   "tagName": "v1.0.30",
-  "publishedAt": "2026-12-05T23:35:44Z",
-  "releaseNotes": "Delete videoplayback (5).mp4",
+  "publishedAt": "2026-12-05T23:47:04Z",
+  "releaseNotes": "Update githubClient.js",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
