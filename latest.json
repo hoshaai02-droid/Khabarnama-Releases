@@ -1,12 +1,12 @@
 {
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.31/Khabarnama-v1.0.31.apk",
-  "sha256": "1e1538681a33063484e3dc34832c94e218c1f0d876fecc8be8c7b0904208b44c",
+  "versionCode": 33,
+  "versionName": "1.0.32",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.32/Khabarnama-v1.0.32.apk",
+  "sha256": "0e13b0ee266a3c399c251de1d36fa94a429864dc9d8078f01c2a92bbfc828c79",
   "fileSizeBytes": 4457632,
-  "tagName": "v1.0.31",
-  "publishedAt": "2026-12-06T00:30:11Z",
-  "releaseNotes": "feat: implement advanced ad scheduling and tracking",
+  "tagName": "v1.0.32",
+  "publishedAt": "2026-12-06T00:44:44Z",
+  "releaseNotes": "feat: support image-only ads and media proxying",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
