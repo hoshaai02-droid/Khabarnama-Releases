@@ -1,12 +1,12 @@
 {
-  "versionCode": 38,
-  "versionName": "1.0.37",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.37/Khabarnama-v1.0.37.apk",
-  "sha256": "98f62f38b347f34ac84fe6049e219e7553fae5ec2b82b13151d216ee37944894",
-  "fileSizeBytes": 4523168,
-  "tagName": "v1.0.37",
-  "publishedAt": "2026-12-06T15:49:24Z",
-  "releaseNotes": "feat(news): support inline links and improve video caption filtering",
+  "versionCode": 39,
+  "versionName": "1.0.38",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.38/Khabarnama-v1.0.38.apk",
+  "sha256": "4504ab373eb4b02eaa011cce8e406d587fa1e134ec3c7a84a70e707b7670b1ff",
+  "fileSizeBytes": 4605088,
+  "tagName": "v1.0.38",
+  "publishedAt": "2026-12-06T17:42:18Z",
+  "releaseNotes": "feat: add football and car market modules",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
