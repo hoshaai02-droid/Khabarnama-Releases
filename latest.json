@@ -1,12 +1,12 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.39",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.39/Khabarnama-v1.0.39.apk",
-  "sha256": "3a2d0ebeaa48cc1750fae9582b369d9aaaf2e7304b59cadcbf293466b7657b00",
-  "fileSizeBytes": 4720357,
-  "tagName": "v1.0.39",
-  "publishedAt": "2026-12-06T18:55:03Z",
-  "releaseNotes": "feat: implement football and car market alerts",
+  "versionCode": 41,
+  "versionName": "1.0.40",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.40/Khabarnama-v1.0.40.apk",
+  "sha256": "6728f6273470d505bf17f313ed2341e26b7fb12599e00f87791d052dfce995b9",
+  "fileSizeBytes": 4785893,
+  "tagName": "v1.0.40",
+  "publishedAt": "2026-12-06T22:23:27Z",
+  "releaseNotes": "test: fix flakiness in ad impression test",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
