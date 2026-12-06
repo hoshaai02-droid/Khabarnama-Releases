@@ -2,11 +2,11 @@
   "versionCode": 33,
   "versionName": "1.0.32",
   "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.32/Khabarnama-v1.0.32.apk",
-  "sha256": "0e13b0ee266a3c399c251de1d36fa94a429864dc9d8078f01c2a92bbfc828c79",
+  "sha256": "73fa0fbb972d39a46eae8c6346030336c2e89e33d4445e48a75443f3be272ba4",
   "fileSizeBytes": 4457632,
   "tagName": "v1.0.32",
-  "publishedAt": "2026-12-06T00:44:44Z",
-  "releaseNotes": "feat: support image-only ads and media proxying",
+  "publishedAt": "2026-12-06T00:54:18Z",
+  "releaseNotes": "ads: update ads.json via Khabarnama Ads Panel (by @hoshaai02-droid)",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
