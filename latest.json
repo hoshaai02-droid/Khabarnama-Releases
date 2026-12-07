@@ -1,12 +1,12 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.43",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.43/Khabarnama-v1.0.43.apk",
-  "sha256": "466dcc0ac668e15cf9a7b858372f2a4ea850b5514051da82eb52688973bc0f80",
-  "fileSizeBytes": 4916965,
-  "tagName": "v1.0.43",
-  "publishedAt": "2026-12-07T11:02:51Z",
-  "releaseNotes": "feat: upgrade football and car market cache schema",
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.44/Khabarnama-v1.0.44.apk",
+  "sha256": "989756df62a08524d4329e161688cba4033130d2ee9171ae1bc89eaedb282b50",
+  "fileSizeBytes": 4933349,
+  "tagName": "v1.0.44",
+  "publishedAt": "2026-12-07T14:27:49Z",
+  "releaseNotes": "feat: enhance price parsing, league mapping, and teams",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
