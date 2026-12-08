@@ -1,12 +1,12 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.49",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.49/Khabarnama-v1.0.49.apk",
-  "sha256": "19ba92e11fe546a29e5749234642251096f7114f4284be7e3bb8d9713448e47f",
-  "fileSizeBytes": 4982501,
-  "tagName": "v1.0.49",
-  "publishedAt": "2026-12-08T09:08:28Z",
-  "releaseNotes": "refactor: clean up unused remote data logic",
+  "versionCode": 51,
+  "versionName": "1.0.50",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.50/Khabarnama-v1.0.50.apk",
+  "sha256": "ff044eb7677f0ffb86a11d552f6294bc716d64ec46205c1efc3cb5c0a1044568",
+  "fileSizeBytes": 4998885,
+  "tagName": "v1.0.50",
+  "publishedAt": "2026-12-08T10:37:33Z",
+  "releaseNotes": "feat: improve article parsing and expand auto feeds",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
