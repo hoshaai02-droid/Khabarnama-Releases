@@ -1,12 +1,12 @@
 {
-  "versionCode": 55,
-  "versionName": "1.0.54",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.54/Khabarnama-v1.0.54.apk",
-  "sha256": "091da9034935afa7555bf062f0213961118b0caed4778923a0a8e0fdd8c71901",
+  "versionCode": 56,
+  "versionName": "1.0.55",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.55/Khabarnama-v1.0.55.apk",
+  "sha256": "70d49734b0867c78b470fcb001cb20f3d4f8ca50148531a64562091153f935d5",
   "fileSizeBytes": 5031653,
-  "tagName": "v1.0.54",
-  "publishedAt": "2026-12-09T19:02:55Z",
-  "releaseNotes": "feat(football): add support for international live streams and stream tiers",
+  "tagName": "v1.0.55",
+  "publishedAt": "2026-12-09T21:46:17Z",
+  "releaseNotes": "feat(news): integrate Namava live streaming and broadcast resolution",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
