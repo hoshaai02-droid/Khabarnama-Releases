@@ -1,12 +1,12 @@
 {
-  "versionCode": 53,
-  "versionName": "1.0.52",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.52/Khabarnama-v1.0.52.apk",
-  "sha256": "3ce91a81f67a3ce7da033e0444c7c41bd5925b21ba9f1ce58a8ae9b9b2d757f4",
-  "fileSizeBytes": 4998885,
-  "tagName": "v1.0.52",
-  "publishedAt": "2026-12-08T21:11:13Z",
-  "releaseNotes": "feat(player): add fullscreen support and tests for football live player",
+  "versionCode": 54,
+  "versionName": "1.0.53",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.53/Khabarnama-v1.0.53.apk",
+  "sha256": "eb51d4dfb1db83485920fea9cf706441569c04558add2e66c31b404f0c216abe",
+  "fileSizeBytes": 5015269,
+  "tagName": "v1.0.53",
+  "publishedAt": "2026-12-09T15:24:31Z",
+  "releaseNotes": "refactor(cars): standardize Iran-Khodro naming and filter registration plans",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
