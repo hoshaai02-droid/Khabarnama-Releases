@@ -1,12 +1,12 @@
 {
-  "versionCode": 54,
-  "versionName": "1.0.53",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.53/Khabarnama-v1.0.53.apk",
-  "sha256": "eb51d4dfb1db83485920fea9cf706441569c04558add2e66c31b404f0c216abe",
-  "fileSizeBytes": 5015269,
-  "tagName": "v1.0.53",
-  "publishedAt": "2026-12-09T15:24:31Z",
-  "releaseNotes": "refactor(cars): standardize Iran-Khodro naming and filter registration plans",
+  "versionCode": 55,
+  "versionName": "1.0.54",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.0.54/Khabarnama-v1.0.54.apk",
+  "sha256": "091da9034935afa7555bf062f0213961118b0caed4778923a0a8e0fdd8c71901",
+  "fileSizeBytes": 5031653,
+  "tagName": "v1.0.54",
+  "publishedAt": "2026-12-09T19:02:55Z",
+  "releaseNotes": "feat(football): add support for international live streams and stream tiers",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
