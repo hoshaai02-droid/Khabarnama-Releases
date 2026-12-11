@@ -1,8 +1,0 @@
-{
-  "name": "خبرنما",
-  "description": "خبرنما؛ اخبار روز از منابع خبری معتبر، در یک برنامه ساده و سریع.",
-  "requestFramePermissions": [],
-  "majorCapabilities": [
-    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
-}
