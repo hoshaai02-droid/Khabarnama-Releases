@@ -1,12 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "1.5.8",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.5.8/Khabarnama-v1.5.8.apk",
-  "sha256": "2b29b23831cade764c111416ccfcc411d3e404b4a1a6562af67d914d94381933",
-  "fileSizeBytes": 5084901,
-  "tagName": "v1.5.8",
-  "publishedAt": "2026-12-11T04:32:34Z",
-  "releaseNotes": "feat(football): add support for Football360 match details and fallback data sources",
+  "versionCode": 60,
+  "versionName": "1.5.9",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.5.9/Khabarnama-v1.5.9.apk",
+  "sha256": "e96ebc718c3dfe175c498a06800d2d0b936b03e9f9f15dc78ea10d80f48c4c86",
+  "fileSizeBytes": 5101285,
+  "tagName": "v1.5.9",
+  "publishedAt": "2026-12-11T09:29:33Z",
+  "releaseNotes": "fix(content): improve article sanitization and error detection",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
