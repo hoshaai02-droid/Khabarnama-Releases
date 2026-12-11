@@ -1,12 +1,12 @@
 {
-  "versionCode": 60,
-  "versionName": "1.5.9",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.5.9/Khabarnama-v1.5.9.apk",
-  "sha256": "e96ebc718c3dfe175c498a06800d2d0b936b03e9f9f15dc78ea10d80f48c4c86",
+  "versionCode": 61,
+  "versionName": "1.6.0",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.0/Khabarnama-v1.6.0.apk",
+  "sha256": "47f0624912b2435b81095469f515a2136e50984f4e0ec1f8269a74306f8ba60f",
   "fileSizeBytes": 5101285,
-  "tagName": "v1.5.9",
-  "publishedAt": "2026-12-11T09:29:33Z",
-  "releaseNotes": "fix(content): improve article sanitization and error detection",
+  "tagName": "v1.6.0",
+  "publishedAt": "2026-12-11T16:48:11Z",
+  "releaseNotes": "feat(update): migrate app update check to worker endpoint and add rollout management",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }

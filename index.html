@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خبرنما — خبرخوان هوشمند و سریع اخبار فارسی</title>
+  <meta name="description" content="اپلیکیشن اندروید خبرنما؛ دریافت مستقیم، دسته‌بندی هوشمند و مطالعه سریع خبرهای معتبر فارسی بدون شلوغی." />
+  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #0b57d0;
+      --primary-hover: #0842a0;
+      --accent: #e59f24;
+      --border: #e2e8f0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --primary: #3b82f6;
+        --primary-hover: #2563eb;
+        --border: #1e293b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      background: radial-gradient(circle at top center, rgba(11, 87, 208, 0.10), transparent 55%), var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      line-height: 1.8;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 20px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 10px 24px rgba(11, 87, 208, 0.22);
+      border: 2px solid rgba(11, 87, 208, 0.14);
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(11, 87, 208, 0.10);
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .chip {
+      padding: 6px 12px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 24px;
+      border-radius: 16px;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 700;
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 10px 24px rgba(11, 87, 208, 0.25);
+    }
+
+    .cta-btn:hover {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .cta-btn svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .sub-links {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .sub-links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .sub-links a:hover {
+      text-decoration: underline;
+    }
+
+    .shared { margin-bottom: 20px; padding: 18px; border-radius: 18px; background: var(--bg); border: 1px solid var(--border); }
+    .shared-label { font-size: 12px; color: var(--muted); font-weight: 700; margin-bottom: 6px; }
+    .shared-title { font-size: 17px; font-weight: 800; line-height: 1.9; margin-bottom: 4px; }
+    .shared-source { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .open-btn { margin-bottom: 8px; }
+    .hint { font-size: 12px; color: var(--muted); }
+    .cta-btn.secondary { background: transparent; color: var(--primary); border: 2px solid var(--primary); box-shadow: none; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo-wrap">
+      <img src="./logo.jpg" alt="لوگوی اپلیکیشن خبرنما" />
+    </div>
+    <span class="badge">اپلیکیشن اندروید خبرخوان فارسی</span>
+    <h1>خبرنما</h1>
+    <p class="lead">
+      آخرین خبرهای معتبر رسانه‌های فارسی‌زبان را یکجا، سریع و بدون شلوغی بخوانید؛
+      با استخراج کامل متن خبر، دسته‌بندی خودکار، مطالعه آفلاین و خلاصه‌ساز هوشمند.
+    </p>
+
+    <div class="features">
+      <span class="chip">متن کامل و سریع اخبار</span>
+      <span class="chip">خلاصه‌سازی آفلاین</span>
+      <span class="chip">پخش ویدیو و صوت</span>
+      <span class="chip">حفظ کامل لینک منبع</span>
+    </div>
+
+    <div id="shared" class="shared" hidden>
+      <div class="shared-label">خبر اشتراک‌گذاشته‌شده</div>
+      <div id="shared-title" class="shared-title"></div>
+      <div id="shared-source" class="shared-source"></div>
+      <a id="open-app" class="cta-btn open-btn" href="#"><span>باز کردن خبر در خبرنما</span></a>
+      <p class="hint" id="open-hint">اگر برنامه را دارید باز می‌شود؛ در غیر این صورت از دکمه‌ی دانلود پایین استفاده کنید.</p>
+    </div>
+
+    <a
+      class="cta-btn"
+      href="https://github.com/hoshaai02-droid/Khabarnama/releases/latest"
+      rel="noopener noreferrer"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 4v-2h14v2H5z" />
+      </svg>
+      <span>دانلود آخرین نسخه اپلیکیشن (APK)</span>
+    </a>
+
+    <p class="sub-links">
+      متن‌باز در <a href="https://github.com/hoshaai02-droid/Khabarnama" rel="noopener noreferrer">گیت‌هاب خبرنما</a>
+    </p>
+  </main>
+  <script>
+  (function () {
+    var APP_ID = "com.aistudio.khabarnama.qxmkpv";
+    var PAGE = location.origin + location.pathname;
+    var params = new URLSearchParams(location.search);
+    var hasArticle = !!(params.get("id") || params.get("u") || params.get("url"));
+    var isAndroid = /Android/i.test(navigator.userAgent);
+    if (!hasArticle) return;
+
+    var box = document.getElementById("shared");
+    box.hidden = false;
+    document.getElementById("shared-title").textContent = (params.get("t") || params.get("title") || "یک خبر برای شما ارسال شده است").slice(0, 200);
+    document.getElementById("shared-source").textContent = (params.get("s") || params.get("source") || "").slice(0, 60);
+
+    var openBtn = document.getElementById("open-app");
+    if (!isAndroid) {
+      openBtn.hidden = true;
+      document.getElementById("open-hint").textContent = "خبرنما یک اپلیکیشن اندروید است. برای خواندن این خبر آن را نصب کنید.";
+      return;
+    }
+
+    var appParams = new URLSearchParams(location.search);
+    appParams.delete("nointent");
+    var appQuery = appParams.toString();
+    var querySuffix = appQuery ? ("?" + appQuery) : "";
+
+    var fbParams = new URLSearchParams(appParams.toString());
+    fbParams.set("nointent", "1");
+    var fallback = PAGE + "?" + fbParams.toString();
+
+    var customUrl = "khabarnama://article" + querySuffix;
+    var intentUrl = "intent://article" + querySuffix +
+      "#Intent;scheme=khabarnama;package=" + APP_ID +
+      ";S.browser_fallback_url=" + encodeURIComponent(fallback) + ";end";
+
+    var isChromeIntent = /Chrome|Chromium|EdgA|SamsungBrowser|OPR/i.test(navigator.userAgent) &&
+      !/Firefox|;\s*wv\)/i.test(navigator.userAgent);
+    openBtn.setAttribute("href", isChromeIntent ? intentUrl : customUrl);
+
+    openBtn.addEventListener("click", function () {
+      if (!isChromeIntent) return;
+      setTimeout(function () {
+        if (document.visibilityState === "visible") {
+          location.href = customUrl;
+        }
+      }, 900);
+    });
+
+    if (!params.get("nointent")) {
+      location.href = isChromeIntent ? intentUrl : customUrl;
+      setTimeout(function () {
+        if (document.visibilityState === "visible") {
+          document.getElementById("open-hint").textContent = "روی دکمه بالا بزنید تا خبر در برنامه باز شود؛ اگر نصب نیست از دکمه دانلود پایین استفاده کنید.";
+        }
+      }, 1200);
+    } else {
+      openBtn.classList.add("secondary");
+      document.getElementById("open-hint").textContent = "برنامه روی این گوشی پیدا نشد. ابتدا آن را دانلود و نصب کنید، سپس دوباره روی لینک خبر بزنید.";
+    }
+  })();
+  </script>
+</body>
+</html>
