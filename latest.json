@@ -1,12 +1,12 @@
 {
-  "versionCode": 67,
-  "versionName": "1.6.6",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.6/Khabarnama-v1.6.6.apk",
-  "sha256": "356d57be77465c86bd14c8487919b37ed1b4218fd50033aff7ca68526173f96d",
-  "fileSizeBytes": 5232357,
-  "tagName": "v1.6.6",
-  "publishedAt": "2026-12-12T17:26:03Z",
-  "releaseNotes": "feat(stream): add DASH support and stream access restriction handling",
+  "versionCode": 68,
+  "versionName": "1.6.7",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.7/Khabarnama-v1.6.7.apk",
+  "sha256": "57fc4006cdcd6ad7267660b3000ed99316aa30ac114eff359b7eb11a354873f6",
+  "fileSizeBytes": 5199589,
+  "tagName": "v1.6.7",
+  "publishedAt": "2026-12-12T21:35:27Z",
+  "releaseNotes": "test(news): mount Compose UI before startup ad evaluation",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
