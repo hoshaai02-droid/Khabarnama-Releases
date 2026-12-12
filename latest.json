@@ -1,12 +1,12 @@
 {
-  "versionCode": 63,
-  "versionName": "1.6.2",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.2/Khabarnama-v1.6.2.apk",
-  "sha256": "5368265be82429083e833ca376bc8ed90a2c1ff8253cf8bea9b859effee2d9e4",
-  "fileSizeBytes": 5117669,
-  "tagName": "v1.6.2",
-  "publishedAt": "2026-12-12T07:32:02Z",
-  "releaseNotes": "refactor(news): improve thread safety for app update check",
+  "versionCode": 64,
+  "versionName": "1.6.3",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.3/Khabarnama-v1.6.3.apk",
+  "sha256": "31473196fc374bfec536fd59f3de3a3ea9617d0608f9e2466bbf6366e7a8ab0b",
+  "fileSizeBytes": 5134053,
+  "tagName": "v1.6.3",
+  "publishedAt": "2026-12-12T09:29:29Z",
+  "releaseNotes": "feat(news): add test reset methods and loading states for news grid",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
