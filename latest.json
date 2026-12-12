@@ -1,12 +1,12 @@
 {
-  "versionCode": 66,
-  "versionName": "1.6.5",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.5/Khabarnama-v1.6.5.apk",
-  "sha256": "31a6b39a35d17a5a609b5631c5cd3ecb543926012e93b398ce98f3ed90113842",
-  "fileSizeBytes": 5150437,
-  "tagName": "v1.6.5",
-  "publishedAt": "2026-12-12T14:39:19Z",
-  "releaseNotes": "feat(news): add broadcast channel registry and stream discovery",
+  "versionCode": 67,
+  "versionName": "1.6.6",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.6/Khabarnama-v1.6.6.apk",
+  "sha256": "356d57be77465c86bd14c8487919b37ed1b4218fd50033aff7ca68526173f96d",
+  "fileSizeBytes": 5232357,
+  "tagName": "v1.6.6",
+  "publishedAt": "2026-12-12T17:26:03Z",
+  "releaseNotes": "feat(stream): add DASH support and stream access restriction handling",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
