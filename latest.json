@@ -1,12 +1,12 @@
 {
-  "versionCode": 64,
-  "versionName": "1.6.3",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.3/Khabarnama-v1.6.3.apk",
-  "sha256": "31473196fc374bfec536fd59f3de3a3ea9617d0608f9e2466bbf6366e7a8ab0b",
-  "fileSizeBytes": 5134053,
-  "tagName": "v1.6.3",
-  "publishedAt": "2026-12-12T09:29:29Z",
-  "releaseNotes": "feat(news): add test reset methods and loading states for news grid",
+  "versionCode": 65,
+  "versionName": "1.6.4",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.4/Khabarnama-v1.6.4.apk",
+  "sha256": "21ffcd279df9c538086977afcc61b8321e379890322668fe83efcd2f52502f79",
+  "fileSizeBytes": 5117669,
+  "tagName": "v1.6.4",
+  "publishedAt": "2026-12-12T11:33:57Z",
+  "releaseNotes": "refactor: optimize startup performance and network resource usage",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
