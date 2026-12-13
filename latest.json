@@ -1,12 +1,12 @@
 {
-  "versionCode": 69,
-  "versionName": "1.6.8",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.8/Khabarnama-v1.6.8.apk",
-  "sha256": "123acb80bafb5a93a6527ac32630aa54c7434ae89b22b2cc1284af8f7ab5dc2b",
+  "versionCode": 70,
+  "versionName": "1.6.9",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.9/Khabarnama-v1.6.9.apk",
+  "sha256": "4aebb4024dc3ea4bc507c60a0317847eabd758aa7778479a967d9fcf09a4a9ff",
   "fileSizeBytes": 4773605,
-  "tagName": "v1.6.8",
-  "publishedAt": "2026-12-12T22:31:59Z",
-  "releaseNotes": "refactor: remove football features and related dependencies",
+  "tagName": "v1.6.9",
+  "publishedAt": "2026-12-13T05:24:28Z",
+  "releaseNotes": "feat(perf): add baseline profile support and optimize startup and refresh concurrency",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
