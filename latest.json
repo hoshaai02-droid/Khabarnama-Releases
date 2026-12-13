@@ -1,12 +1,12 @@
 {
-  "versionCode": 70,
-  "versionName": "1.6.9",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.6.9/Khabarnama-v1.6.9.apk",
-  "sha256": "4aebb4024dc3ea4bc507c60a0317847eabd758aa7778479a967d9fcf09a4a9ff",
-  "fileSizeBytes": 4773605,
-  "tagName": "v1.6.9",
-  "publishedAt": "2026-12-13T05:24:28Z",
-  "releaseNotes": "feat(perf): add baseline profile support and optimize startup and refresh concurrency",
+  "versionCode": 71,
+  "versionName": "1.7.0",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.0/Khabarnama-v1.7.0.apk",
+  "sha256": "f36a30fab8c6cc8f229d227fe07a544a2ce091130ccf7bbca8da0b1a62a301dc",
+  "fileSizeBytes": 4789989,
+  "tagName": "v1.7.0",
+  "publishedAt": "2026-12-13T09:20:53Z",
+  "releaseNotes": "refactor: centralize concurrency configuration",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
