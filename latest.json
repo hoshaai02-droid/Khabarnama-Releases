@@ -1,12 +1,12 @@
 {
-  "versionCode": 73,
-  "versionName": "1.7.2",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.2/Khabarnama-v1.7.2.apk",
-  "sha256": "9fd1d5cff1f9d17beb73771493c597c924ab6bcb899b089c8273d21f5cb2ae5b",
-  "fileSizeBytes": 4822836,
-  "tagName": "v1.7.2",
-  "publishedAt": "2026-12-13T12:44:53Z",
-  "releaseNotes": "feat(football): add football feature data layer and database schema",
+  "versionCode": 74,
+  "versionName": "1.7.3",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.3/Khabarnama-v1.7.3.apk",
+  "sha256": "68565fbcb6e88b8afdbf2f0a79d6fe59fbdfbde0c92a8d30ea8974060ed9ca3f",
+  "fileSizeBytes": 4917044,
+  "tagName": "v1.7.3",
+  "publishedAt": "2026-12-13T15:47:00Z",
+  "releaseNotes": "refactor(news): synchronize coalesceJob handling in CategoryFeedCoordinator",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
