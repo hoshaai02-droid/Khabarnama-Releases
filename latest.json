@@ -1,12 +1,12 @@
 {
-  "versionCode": 75,
-  "versionName": "1.7.4",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.4/Khabarnama-v1.7.4.apk",
-  "sha256": "fb94651a5a248172c6c038bed7378454268874c667c2019eccabfc7cb06f0d5e",
-  "fileSizeBytes": 4937524,
-  "tagName": "v1.7.4",
-  "publishedAt": "2026-12-13T17:03:16Z",
-  "releaseNotes": "feat(football): implement footballi.net integration and enhance data quality",
+  "versionCode": 76,
+  "versionName": "1.7.5",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.5/Khabarnama-v1.7.5.apk",
+  "sha256": "fef2e757f18cd0eef57453f2438649b5636d863b5cd46441ae44fcd53775f7de",
+  "fileSizeBytes": 5052212,
+  "tagName": "v1.7.5",
+  "publishedAt": "2026-12-13T18:37:01Z",
+  "releaseNotes": "feat(football): add live streaming and match detail features",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
