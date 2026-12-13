@@ -1,12 +1,12 @@
 {
-  "versionCode": 71,
-  "versionName": "1.7.0",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.0/Khabarnama-v1.7.0.apk",
-  "sha256": "f36a30fab8c6cc8f229d227fe07a544a2ce091130ccf7bbca8da0b1a62a301dc",
+  "versionCode": 72,
+  "versionName": "1.7.1",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.1/Khabarnama-v1.7.1.apk",
+  "sha256": "078a8c5878d94975bb568d4adf520d06b13ec9f16681e5699cbb382732a87e76",
   "fileSizeBytes": 4789989,
-  "tagName": "v1.7.0",
-  "publishedAt": "2026-12-13T09:20:53Z",
-  "releaseNotes": "refactor: centralize concurrency configuration",
+  "tagName": "v1.7.1",
+  "publishedAt": "2026-12-13T10:06:50Z",
+  "releaseNotes": "feat(debug): add LeakCanary, StrictMode, and Compose compiler reports",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
