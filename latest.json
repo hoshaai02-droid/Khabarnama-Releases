@@ -1,12 +1,12 @@
 {
-  "versionCode": 74,
-  "versionName": "1.7.3",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.3/Khabarnama-v1.7.3.apk",
-  "sha256": "68565fbcb6e88b8afdbf2f0a79d6fe59fbdfbde0c92a8d30ea8974060ed9ca3f",
-  "fileSizeBytes": 4917044,
-  "tagName": "v1.7.3",
-  "publishedAt": "2026-12-13T15:47:00Z",
-  "releaseNotes": "refactor(news): synchronize coalesceJob handling in CategoryFeedCoordinator",
+  "versionCode": 75,
+  "versionName": "1.7.4",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.4/Khabarnama-v1.7.4.apk",
+  "sha256": "fb94651a5a248172c6c038bed7378454268874c667c2019eccabfc7cb06f0d5e",
+  "fileSizeBytes": 4937524,
+  "tagName": "v1.7.4",
+  "publishedAt": "2026-12-13T17:03:16Z",
+  "releaseNotes": "feat(football): implement footballi.net integration and enhance data quality",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
