@@ -1,12 +1,12 @@
 {
-  "versionCode": 77,
-  "versionName": "1.7.6",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.6/Khabarnama-v1.7.6.apk",
-  "sha256": "806c3f23c5492d2a73d554dba241139b4565f4115b76f89a4695caed4859cd00",
-  "fileSizeBytes": 5084980,
-  "tagName": "v1.7.6",
-  "publishedAt": "2026-12-13T21:44:21Z",
-  "releaseNotes": "feat(football): add streaming providers and update league data",
+  "versionCode": 78,
+  "versionName": "1.7.7",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.7/Khabarnama-v1.7.7.apk",
+  "sha256": "a3ac9f92932cee731da0bf7acee8484d5f261e8791e36943aba7329fdede75ac",
+  "fileSizeBytes": 5105460,
+  "tagName": "v1.7.7",
+  "publishedAt": "2026-12-14T00:08:45Z",
+  "releaseNotes": "feat(football): add match notification reminders and scheduling",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
