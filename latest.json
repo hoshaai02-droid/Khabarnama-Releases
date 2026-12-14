@@ -1,12 +1,12 @@
 {
-  "versionCode": 80,
-  "versionName": "1.7.9",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.9/Khabarnama-v1.7.9.apk",
-  "sha256": "7bdf9aea544a36c4fa46cc73028dbf933f35d14b098e1b1888eb916fe922d186",
-  "fileSizeBytes": 5162804,
-  "tagName": "v1.7.9",
-  "publishedAt": "2026-12-14T11:13:23Z",
-  "releaseNotes": "feat(football,market): add team squad fetching and expiration purging",
+  "versionCode": 81,
+  "versionName": "1.8.0",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.0/Khabarnama-v1.8.0.apk",
+  "sha256": "1f3ef214df4d5523275cd41843efcb5cf6b77b419833e47816af3ec3e1fd7b7e",
+  "fileSizeBytes": 5179188,
+  "tagName": "v1.8.0",
+  "publishedAt": "2026-12-14T14:13:58Z",
+  "releaseNotes": "feat(car): add lifecycle management and TTL for car notices",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
