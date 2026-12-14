@@ -1,12 +1,12 @@
 {
-  "versionCode": 78,
-  "versionName": "1.7.7",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.7/Khabarnama-v1.7.7.apk",
-  "sha256": "a3ac9f92932cee731da0bf7acee8484d5f261e8791e36943aba7329fdede75ac",
-  "fileSizeBytes": 5105460,
-  "tagName": "v1.7.7",
-  "publishedAt": "2026-12-14T00:08:45Z",
-  "releaseNotes": "feat(football): add match notification reminders and scheduling",
+  "versionCode": 79,
+  "versionName": "1.7.8",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.7.8/Khabarnama-v1.7.8.apk",
+  "sha256": "4d87c76240ab93deb628e285a1d15007a39301a3d455f7bfdfcc71460a1dcefb",
+  "fileSizeBytes": 5125940,
+  "tagName": "v1.7.8",
+  "publishedAt": "2026-12-14T09:37:56Z",
+  "releaseNotes": "feat(football): add match stats and lineups from ESPN summary API",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
