@@ -1,12 +1,12 @@
 {
-  "versionCode": 82,
-  "versionName": "1.8.1",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.1/Khabarnama-v1.8.1.apk",
-  "sha256": "bd04b035417c354c767efeb6216c5775b17a99f23d4ee0ba8dda3c151883fc08",
-  "fileSizeBytes": 5195572,
-  "tagName": "v1.8.1",
-  "publishedAt": "2026-12-14T16:14:22Z",
-  "releaseNotes": "feat(football): improve match alerts and team squad fetching",
+  "versionCode": 83,
+  "versionName": "1.8.2",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.2/Khabarnama-v1.8.2.apk",
+  "sha256": "8d8431c6d57476ca576a70742e1c56eba9a5d6e878a50b7b543fad3a97196bef",
+  "fileSizeBytes": 4863797,
+  "tagName": "v1.8.2",
+  "publishedAt": "2026-12-18T08:26:32Z",
+  "releaseNotes": "chore: improve app stability, signing, and security config",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
