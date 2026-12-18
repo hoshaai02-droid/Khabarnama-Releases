@@ -1,12 +1,12 @@
 {
-  "versionCode": 86,
-  "versionName": "1.8.5",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.5/Khabarnama-v1.8.5.apk",
-  "sha256": "e1b3cc9e0e3098cb632fdbf539de4091361eb702054fdb317747e011738ac0a6",
+  "versionCode": 87,
+  "versionName": "1.8.6",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.6/Khabarnama-v1.8.6.apk",
+  "sha256": "08e1148e9c2198afb68d55ece5dcc38b42d67e4e08134ad450e22c8da6d67448",
   "fileSizeBytes": 4949813,
-  "tagName": "v1.8.5",
-  "publishedAt": "2026-12-18T12:07:32Z",
-  "releaseNotes": "i18n: localize storage folders, music categories, and curation anchors to Persian",
+  "tagName": "v1.8.6",
+  "publishedAt": "2026-12-18T13:22:36Z",
+  "releaseNotes": "feat(music): add category coverage to sources and update schema",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
