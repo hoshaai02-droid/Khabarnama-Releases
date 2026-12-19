@@ -1,12 +1,12 @@
 {
-  "versionCode": 86,
-  "versionName": "1.8.5",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.5/Khabarnama-v1.8.5.apk",
-  "sha256": "c72060b95f1678f6ff5a7bb2296b5c6097bccc0d1251e67d47c006c874502e07",
+  "versionCode": 87,
+  "versionName": "1.8.6",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.6/Khabarnama-v1.8.6.apk",
+  "sha256": "d940d6cafc48d005c761769752b1df3855f6bbcbf6dab644597c7959df9dbe40",
   "fileSizeBytes": 4880181,
-  "tagName": "v1.8.5",
-  "publishedAt": "2026-12-19T11:26:21Z",
-  "releaseNotes": "chore(ci): add privacy policy sync workflow and update manifest permissions",
+  "tagName": "v1.8.6",
+  "publishedAt": "2026-12-19T11:54:35Z",
+  "releaseNotes": "ci: include .nojekyll in release deployments and sync assets",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
