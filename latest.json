@@ -1,12 +1,12 @@
 {
-  "versionCode": 87,
-  "versionName": "1.8.6",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.6/Khabarnama-v1.8.6.apk",
-  "sha256": "d940d6cafc48d005c761769752b1df3855f6bbcbf6dab644597c7959df9dbe40",
-  "fileSizeBytes": 4880181,
-  "tagName": "v1.8.6",
-  "publishedAt": "2026-12-19T11:54:35Z",
-  "releaseNotes": "ci: include .nojekyll in release deployments and sync assets",
+  "versionCode": 88,
+  "versionName": "1.8.7",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.7/Khabarnama-v1.8.7.apk",
+  "sha256": "183294459b0566f4fba55d45b941b8a26724a7e034faaa0b57c069a6c4d11218",
+  "fileSizeBytes": 4896565,
+  "tagName": "v1.8.7",
+  "publishedAt": "2026-12-19T12:37:55Z",
+  "releaseNotes": "fix(football): improve match state reconciliation and finished detection",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
