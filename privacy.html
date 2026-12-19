@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سیاست حفظ حریم خصوصی — خبرنما</title>
+  <meta name="description" content="سیاست حفظ حریم خصوصی اپلیکیشن اندروید خبرنما، منطبق با عملکرد واقعی برنامه و مجوزهای مورد استفاده." />
+  <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #0b57d0;
+      --primary-hover: #0842a0;
+      --border: #e2e8f0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --primary: #3b82f6;
+        --primary-hover: #2563eb;
+        --border: #1e293b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+      background: radial-gradient(circle at top center, rgba(11, 87, 208, 0.08), transparent 55%), var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 16px;
+      line-height: 1.9;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 24px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(11, 87, 208, 0.10);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    section {
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    p, li {
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    ul {
+      padding-right: 20px;
+      margin-top: 6px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    code {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      padding: 1px 6px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .note {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">اپلیکیشن اندروید خبرنما (<code>app.khabarnama.news</code>)</span>
+      <h1>سیاست حفظ حریم خصوصی</h1>
+      <p class="meta">آخرین بازبینی: متناسب با نسخه ۱.۸.۳ برنامه</p>
+    </header>
+
+    <section>
+      <h2>۱. اطلاعاتی که برنامه جمع‌آوری نمی‌کند</h2>
+      <p>
+        خبرنما نیازی به ثبت‌نام یا حساب کاربری ندارد. این برنامه اطلاعات هویتی مستقیم مانند نام، ایمیل، شماره تلفن، فهرست مخاطبان یا پیامک‌های شما را جمع‌آوری نمی‌کند و از شناسه‌های تبلیغاتی یا سخت‌افزاری دستگاه (مانند <code>AD_ID</code>، <code>ANDROID_ID</code> یا <code>IMEI</code>) نیز استفاده نمی‌کند.
+      </p>
+    </section>
+
+    <section>
+      <h2>۲. مجوز موقعیت مکانی (<code>ACCESS_COARSE_LOCATION</code>)</h2>
+      <p>
+        استفاده از موقعیت مکانی کاملاً اختیاری است و فقط زمانی درخواست می‌شود که کاربر در بخش هواشناسی روی دریافت وضعیت آب‌وهوای موقعیت فعلی بزند. این مجوز صرفاً برای دریافت پیش‌بینی آب‌وهوا از سرویس هواشناسی به کار می‌رود و در صورت رد کردن آن، امکان جستجو و انتخاب دستی شهرهای ایران بدون محدودیت در دسترس است. موقعیت مکانی کاربران در سرورهای توسعه‌دهنده ذخیره نمی‌شود و برای تبلیغات یا فروش داده استفاده نمی‌شود.
+      </p>
+    </section>
+
+    <section>
+      <h2>۳. اینترنت و ارتباط با سرورها (<code>INTERNET</code> و <code>ACCESS_NETWORK_STATE</code>)</h2>
+      <p>برنامه برای ارائه قابلیت‌های اصلی خود از اتصال اینترنت استفاده می‌کند:</p>
+      <ul>
+        <li>دریافت مستقیم فیدهای رسمی <code>RSS</code>، <code>Atom</code> و <code>JSON</code>، متن و تصاویر اخبار از رسانه‌های فارسی‌زبان؛</li>
+        <li>دریافت اطلاعات فوتبال، خودرو، نرخ ارز و طلا و هواشناسی؛</li>
+        <li>پخش فایل‌های صوتی و ویدیویی مرتبط با اخبار؛</li>
+        <li>بررسی وضعیت دسترسی برنامه، وجود نسخه جدید و دریافت پیکربندی تبلیغات داخل برنامه از سرور سرویس‌دهنده خبرنما (روی دامنه <code>workers.dev</code>).</li>
+      </ul>
+      <p>
+        مانند تمام ارتباطات اینترنتی، نشانی IP و هدرهای فنی معمول درخواست (مانند نوع مرورگر/برنامه) هنگام اتصال به هر سرور یا رسانه مقصد به‌طور طبیعی در آن سرور دریافت می‌شود.
+      </p>
+    </section>
+
+    <section>
+      <h2>۴. شناسه نصب و آمارگیری</h2>
+      <p>
+        برنامه یک شناسه تصادفی محلی (<code>UUIDv4</code>) روی دستگاه تولید می‌کند. در نسخه فعلی برنامه، ارسال رویدادهای آماری به‌صورت پیش‌فرض غیرفعال است و برنامه ردیابی رفتاری بین‌اپلیکیشنی انجام نمی‌دهد.
+      </p>
+    </section>
+
+    <section>
+      <h2>۵. اعلان‌ها و یادآورها (<code>POST_NOTIFICATIONS</code>، <code>VIBRATE</code>، <code>WAKE_LOCK</code>، <code>RECEIVE_BOOT_COMPLETED</code>)</h2>
+      <p>
+        مجوز اعلان اختیاری است و فقط برای ارسال هشدار شروع مسابقات فوتبال و اطلاعیه‌های خودرویی که کاربر انتخاب کرده است به کار می‌رود. یادآورها به‌صورت محلی روی دستگاه زمان‌بندی می‌شوند و پس از راه‌اندازی مجدد گوشی یا به‌روزرسانی برنامه دوباره تنظیم می‌گردند.
+      </p>
+    </section>
+
+    <section>
+      <h2>۶. دانلود فایل‌های صوتی و ویدیویی</h2>
+      <p>
+        فایل‌های صوتی و ویدیویی تنها با درخواست مستقیم کاربر دانلود شده و در پوشه <code>Downloads/خبرنما</code> روی حافظه دستگاه ذخیره می‌شوند. مجوز نوشتن در حافظه خارجی (<code>WRITE_EXTERNAL_STORAGE</code>) صرفاً برای اندروید ۸ و ۹ (نسخه ۲۸ و پایین‌تر) تعریف شده است و برنامه هیچ مجوز خواندن گالری یا تمامی فایل‌های دستگاه درخواست نمی‌کند.
+      </p>
+    </section>
+
+    <section>
+      <h2>۷. ذخیره‌سازی محلی و عدم پشتیبان‌گیری خودکار ابری</h2>
+      <p>
+        اخبار ذخیره‌شده (نشانک‌ها)، حافظه موقت خبرها، منابع منتخب، یادآورهای مسابقات و تنظیمات برنامه به‌صورت محلی روی گوشی شما (با استفاده از <code>Room</code> و <code>DataStore</code>) نگهداری می‌شوند. پشتیبان‌گیری خودکار ابری اندروید برای خبرنما غیرفعال است (<code>allowBackup=&quot;false&quot;</code>). با پاک‌سازی داده‌های برنامه یا حذف آن از گوشی، این اطلاعات محلی پاک می‌شوند.
+      </p>
+    </section>
+
+    <section>
+      <h2>۸. نمایشگر وب داخلی و پیوندهای خارجی</h2>
+      <p>
+        نمایشگر وب داخلی (<code>WebView</code>) تنها برای پخش ویدیوهای تعبیه‌شده و استخراج متن برخی صفحات خبری به کار می‌رود و در استخراج‌گر متن، کوکی‌های شخص ثالث غیرفعال هستند. هنگام باز کردن لینک اصلی خبر، صفحه پخش زنده یا صفحه فروشگاه (کافه‌بازار / مایکت)، سیاست حفظ حریم خصوصی همان وب‌سایت یا فروشگاه حاکم خواهد بود.
+      </p>
+    </section>
+
+    <section>
+      <h2>۹. تغییرات و راه‌های تماس</h2>
+      <p class="note">
+        این سند در صورت تغییر در مجوزها یا نحوه پردازش داده‌ها در نسخه‌های بعدی خبرنما به‌روزرسانی خواهد شد.
+        <br />
+        راه ارتباطی و پشتیبانی توسعه‌دهنده: <a href="mailto:support.khabarnama@gmail.com" dir="ltr">support.khabarnama@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <a href="./index.html">بازگشت به صفحه معرفی خبرنما</a>
+      <span>خبرنما — حفظ حریم خصوصی کاربران</span>
+    </footer>
+  </main>
+</body>
+</html>
