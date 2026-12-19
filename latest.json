@@ -1,12 +1,12 @@
 {
-  "versionCode": 85,
-  "versionName": "1.8.4",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.4/Khabarnama-v1.8.4.apk",
-  "sha256": "883e65fe3e2751c7f23576a7ce9f5cb5aff488a5aa096616271ae2df1f4cb34f",
+  "versionCode": 86,
+  "versionName": "1.8.5",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.5/Khabarnama-v1.8.5.apk",
+  "sha256": "c72060b95f1678f6ff5a7bb2296b5c6097bccc0d1251e67d47c006c874502e07",
   "fileSizeBytes": 4880181,
-  "tagName": "v1.8.4",
-  "publishedAt": "2026-12-18T21:34:56Z",
-  "releaseNotes": "feat(audio): add audio download cancellation and path helpers",
+  "tagName": "v1.8.5",
+  "publishedAt": "2026-12-19T11:26:21Z",
+  "releaseNotes": "chore(ci): add privacy policy sync workflow and update manifest permissions",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
