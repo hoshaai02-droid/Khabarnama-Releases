@@ -1,12 +1,12 @@
 {
-  "versionCode": 89,
-  "versionName": "1.8.8",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.8/Khabarnama-v1.8.8.apk",
-  "sha256": "f805970f3ac0c32c8e73d0e2bc9811ea926921c8a36356a30a9e25d05a043b68",
-  "fileSizeBytes": 4925237,
-  "tagName": "v1.8.8",
-  "publishedAt": "2026-12-19T18:29:23Z",
-  "releaseNotes": "feat(football): add match audio alarm scheduling and notifications",
+  "versionCode": 90,
+  "versionName": "1.8.9",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.9/Khabarnama-v1.8.9.apk",
+  "sha256": "a84a4e4e0dc8780d76dabc1064f0cda9bc08caf9c306a5fcc64d87900c831d1e",
+  "fileSizeBytes": 4908853,
+  "tagName": "v1.8.9",
+  "publishedAt": "2026-12-21T09:45:15Z",
+  "releaseNotes": "refactor(news): improve concurrency and queue deduplication in NewsGridComponents",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
