@@ -1,12 +1,12 @@
 {
-  "versionCode": 91,
-  "versionName": "1.9.0",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.0/Khabarnama-v1.9.0.apk",
-  "sha256": "ccf3d982de8cf35ca9ffe35cd16ead3f9c045d1a3f54c5239cc073ee41e0eac0",
+  "versionCode": 92,
+  "versionName": "1.9.1",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.1/Khabarnama-v1.9.1.apk",
+  "sha256": "49583bb5c7dfa23147732d2584403b0970116b59f82d5be35a38cd2dc17d3c13",
   "fileSizeBytes": 4925237,
-  "tagName": "v1.9.0",
-  "publishedAt": "2027-01-01T10:44:03Z",
-  "releaseNotes": "refactor(ui): update football components and UI styling",
+  "tagName": "v1.9.1",
+  "publishedAt": "2027-01-01T11:39:51Z",
+  "releaseNotes": "fix(news): improve image fallbacks and network resilience",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
