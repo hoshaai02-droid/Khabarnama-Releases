@@ -1,12 +1,12 @@
 {
-  "versionCode": 90,
-  "versionName": "1.8.9",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.8.9/Khabarnama-v1.8.9.apk",
-  "sha256": "a84a4e4e0dc8780d76dabc1064f0cda9bc08caf9c306a5fcc64d87900c831d1e",
-  "fileSizeBytes": 4908853,
-  "tagName": "v1.8.9",
-  "publishedAt": "2026-12-21T09:45:15Z",
-  "releaseNotes": "refactor(news): improve concurrency and queue deduplication in NewsGridComponents",
+  "versionCode": 91,
+  "versionName": "1.9.0",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.0/Khabarnama-v1.9.0.apk",
+  "sha256": "ccf3d982de8cf35ca9ffe35cd16ead3f9c045d1a3f54c5239cc073ee41e0eac0",
+  "fileSizeBytes": 4925237,
+  "tagName": "v1.9.0",
+  "publishedAt": "2027-01-01T10:44:03Z",
+  "releaseNotes": "refactor(ui): update football components and UI styling",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
