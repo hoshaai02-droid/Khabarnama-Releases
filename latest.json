@@ -1,12 +1,12 @@
 {
-  "versionCode": 95,
-  "versionName": "1.9.4",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.4/Khabarnama-v1.9.4.apk",
-  "sha256": "3ea70c66cfc2c2c953628a267a16ae2a7de2d678f65c2a658b734c24a4426556",
+  "versionCode": 96,
+  "versionName": "1.9.5",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.5/Khabarnama-v1.9.5.apk",
+  "sha256": "2c140529897cabebd5885bcf038e75668404ab967d65cf8def09da27733007d5",
   "fileSizeBytes": 4925237,
-  "tagName": "v1.9.4",
-  "publishedAt": "2027-01-01T14:59:54Z",
-  "releaseNotes": "feat(share): add persistent short links via Cloudflare Worker API",
+  "tagName": "v1.9.5",
+  "publishedAt": "2027-01-01T16:25:08Z",
+  "releaseNotes": "feat(share): require D1 persistence for short links and improve error handling",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
