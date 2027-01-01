@@ -1,12 +1,12 @@
 {
-  "versionCode": 93,
-  "versionName": "1.9.2",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.2/Khabarnama-v1.9.2.apk",
-  "sha256": "1c041a38aac7247ea1b38a09cca6db5585a646169cd7bc7b36a530c9527af570",
+  "versionCode": 94,
+  "versionName": "1.9.3",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.3/Khabarnama-v1.9.3.apk",
+  "sha256": "98f2338fbe6bdeb64400109eb16263dff56898fc3ffa2f7d7724602278334219",
   "fileSizeBytes": 4925237,
-  "tagName": "v1.9.2",
-  "publishedAt": "2027-01-01T12:36:30Z",
-  "releaseNotes": "refactor(ui): update article detail layout and add verification tests",
+  "tagName": "v1.9.3",
+  "publishedAt": "2027-01-01T13:36:01Z",
+  "releaseNotes": "feat(sharing): migrate share links to worker domain and fix encoding issues",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
