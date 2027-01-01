@@ -3,9 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>خبرنما — خبرخوان هوشمند و سریع اخبار فارسی</title>
-  <meta name="description" content="اپلیکیشن اندروید خبرنما؛ دریافت مستقیم، دسته‌بندی هوشمند و مطالعه سریع خبرهای معتبر فارسی بدون شلوغی." />
+  <title>خبرنما – خبرخوان هوشمند و سریع | اخبار فارسی</title>
+  <meta name="description" content="این خبر را در اپلیکیشن خبرنما بخوانید • اخبار فارسی؛ دریافت مستقیم، دسته‌بندی هوشمند و مطالعه سریع خبرهای معتبر بدون شلوغی." />
+  <link rel="canonical" href="https://hoshaai02-droid.github.io/Khabarnama-Releases/" />
   <link rel="icon" type="image/jpeg" href="./logo.jpg" />
+  <link rel="apple-touch-icon" href="./logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:site_name" content="خبرنما – خبرخوان هوشمند و سریع" />
+  <meta property="og:title" content="خبرنما – خبرخوان هوشمند و سریع" />
+  <meta property="og:description" content="این خبر را در اپلیکیشن خبرنما بخوانید • اخبار فارسی" />
+  <meta property="og:url" content="https://hoshaai02-droid.github.io/Khabarnama-Releases/" />
+  <meta property="og:image" content="https://hoshaai02-droid.github.io/Khabarnama-Releases/share-preview.jpg" />
+  <meta property="og:image:secure_url" content="https://hoshaai02-droid.github.io/Khabarnama-Releases/share-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="خبرنما – خبرخوان هوشمند و سریع | اخبار فارسی" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="خبرنما – خبرخوان هوشمند و سریع" />
+  <meta name="twitter:description" content="این خبر را در اپلیکیشن خبرنما بخوانید • اخبار فارسی" />
+  <meta name="twitter:image" content="https://hoshaai02-droid.github.io/Khabarnama-Releases/share-preview.jpg" />
+  <meta name="theme-color" content="#0B57D0" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -227,10 +246,38 @@
     var isAndroid = /Android/i.test(navigator.userAgent);
     if (!hasArticle) return;
 
+    function safeDecode(v) {
+      try { return decodeURIComponent(v); } catch (_) { return v; }
+    }
+    function unwrapParam(v) {
+      var cur = String(v || "");
+      for (var i = 0; i < 2; i++) {
+        if (!/%25[0-9a-fA-F]{2}/.test(cur)) break;
+        var next = safeDecode(cur);
+        if (next === cur) break;
+        cur = next;
+      }
+      return cur;
+    }
+    function buildCleanQuery(searchParams) {
+      var parts = [];
+      searchParams.forEach(function (val, key) {
+        if (val !== null && val !== undefined && val !== "") {
+          parts.push(encodeURIComponent(key) + "=" + encodeURIComponent(unwrapParam(val)));
+        }
+      });
+      return parts.join("&");
+    }
+
     var box = document.getElementById("shared");
     box.hidden = false;
-    document.getElementById("shared-title").textContent = (params.get("t") || params.get("title") || "یک خبر برای شما ارسال شده است").slice(0, 200);
-    document.getElementById("shared-source").textContent = (params.get("s") || params.get("source") || "").slice(0, 60);
+    var sharedTitle = unwrapParam(params.get("t") || params.get("title") || "یک خبر برای شما ارسال شده است").slice(0, 200);
+    var sharedSource = unwrapParam(params.get("s") || params.get("source") || "").slice(0, 60);
+    document.getElementById("shared-title").textContent = sharedTitle;
+    document.getElementById("shared-source").textContent = sharedSource;
+    if (sharedTitle) {
+      document.title = sharedTitle + " | خبرنما – خبرخوان هوشمند و سریع";
+    }
 
     var openBtn = document.getElementById("open-app");
     if (!isAndroid) {
@@ -241,12 +288,12 @@
 
     var appParams = new URLSearchParams(location.search);
     appParams.delete("nointent");
-    var appQuery = appParams.toString();
+    var appQuery = buildCleanQuery(appParams);
     var querySuffix = appQuery ? ("?" + appQuery) : "";
 
     var fbParams = new URLSearchParams(appParams.toString());
     fbParams.set("nointent", "1");
-    var fallback = PAGE + "?" + fbParams.toString();
+    var fallback = PAGE + "?" + buildCleanQuery(fbParams);
 
     var customUrl = "khabarnama://article" + querySuffix;
     var intentUrl = "intent://article" + querySuffix +
