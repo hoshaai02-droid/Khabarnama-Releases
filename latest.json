@@ -1,12 +1,12 @@
 {
-  "versionCode": 96,
-  "versionName": "1.9.5",
-  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.5/Khabarnama-v1.9.5.apk",
-  "sha256": "2c140529897cabebd5885bcf038e75668404ab967d65cf8def09da27733007d5",
-  "fileSizeBytes": 4925237,
-  "tagName": "v1.9.5",
-  "publishedAt": "2027-01-01T16:25:08Z",
-  "releaseNotes": "feat(share): require D1 persistence for short links and improve error handling",
+  "versionCode": 97,
+  "versionName": "1.9.6",
+  "downloadUrl": "https://github.com/hoshaai02-droid/Khabarnama-Releases/releases/download/v1.9.6/Khabarnama-v1.9.6.apk",
+  "sha256": "924953f99cb80e7c33224777e91476c059ed10b27c00589664d1eec2a0421c93",
+  "fileSizeBytes": 4941621,
+  "tagName": "v1.9.6",
+  "publishedAt": "2027-01-01T16:54:50Z",
+  "releaseNotes": "feat(sharing): decouple share links from admin worker domain",
   "forceUpdate": false,
   "signerSha256": "782016cfe011512d83d5dd0f7939360a2688ca41570d407ed8f0e48f369d4785"
 }
